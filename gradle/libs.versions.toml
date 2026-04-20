@@ -1,0 +1,15 @@
+[versions]
+dotenv = "4.0.0"
+commons = "0.1.0"
+
+antlr = "4.13.2"
+
+[plugins]
+antlr = { id = "antlr" }
+dotenv = { id = "co.uzzu.dotenv.gradle", version.ref = "dotenv" }
+publish = { id = "maven-publish" }
+commons = { id = "dev.lyranie.commons-gradle", version.ref = "commons" }
+
+[libraries]
+antlr = { group = "org.antlr", name = "antlr4", version.ref = "antlr" }
+antlr-runtime = { group = "org.antlr", name = "antlr4-runtime", version.ref = "antlr" }
